@@ -1,47 +1,47 @@
 {
- "generated_at": 1796169478,
- "previous_generated_at": 1795875859,
+ "generated_at": 1796392901,
+ "previous_generated_at": 1796169478,
  "items": [
   {
    "id": "3823470755",
    "title": "Floating Damage Numbers [Remastered]",
-   "subscribers": 700,
+   "subscribers": 701,
    "favorites": 52,
-   "views": 2109,
+   "views": 2124,
    "comments": 3,
    "time_updated": 1792504781,
    "creator": "76561198087263686",
    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823470755",
    "delta": {
-    "subscribers": 9,
-    "favorites": 1,
-    "views": 23,
+    "subscribers": 1,
+    "favorites": 0,
+    "views": 15,
     "comments": 0
    }
   },
   {
    "id": "3823299960",
    "title": "2x Trophy Bonuses",
-   "subscribers": 1890,
-   "favorites": 135,
-   "views": 5339,
+   "subscribers": 1929,
+   "favorites": 136,
+   "views": 5419,
    "comments": 3,
    "time_updated": 1792472757,
    "creator": "76561198087263686",
    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823299960",
    "delta": {
-    "subscribers": 54,
-    "favorites": 3,
-    "views": 140,
+    "subscribers": 39,
+    "favorites": 1,
+    "views": 80,
     "comments": 0
    }
   },
   {
    "id": "3822703127",
    "title": "Quick Mask Toggle (Remastered)",
-   "subscribers": 59,
+   "subscribers": 62,
    "favorites": 11,
-   "views": 1279,
+   "views": 1292,
    "comments": 1,
    "time_updated": 1792381153,
    "creator": "76561198087263686",
@@ -49,7 +49,7 @@
    "delta": {
     "subscribers": 3,
     "favorites": 0,
-    "views": 4,
+    "views": 13,
     "comments": 0
    }
   }
