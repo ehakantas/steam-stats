@@ -24,19 +24,18 @@ except Exception:
 new_comments = sum(c.get("new_since_last") or 0 for c in comments.values())
 
 
-def delta(d):
-    return f" ({d:+d})" if d else ""
-
-
 lines = []
 tot = {"subscribers": 0, "views": 0}
 new_tot = {"subscribers": 0, "views": 0}
-for n, i in enumerate(stats["items"]):
+for i in stats["items"]:
     d = i.get("delta") or {}
-    if n < 8:  # keep the message short; totals below still cover every mod
-        lines += [f"{i['title']}:",
-                  f"{i['subscribers']}{delta(d.get('subscribers'))} abone,",
-                  f"{i['views']}{delta(d.get('views'))} görüntülenme"]
+    c = (comments.get(i["id"]) or {}).get("new_since_last") or 0
+    # Per-mod lines show only what is new since the last report; unchanged mods are left out.
+    parts = [f"{d[k]:+d} {label}" for k, label in (("subscribers", "abone"), ("views", "görüntülenme")) if d.get(k)]
+    if c:
+        parts.append(f"{c:+d} yorum")
+    if parts:
+        lines += [f"{i['title']}: " + ", ".join(parts)]
     for k in tot:
         if i.get(k) is None:  # Steam occasionally omits a counter; skip it instead of crashing
             continue
@@ -45,11 +44,13 @@ for n, i in enumerate(stats["items"]):
 
 dashboard = os.environ.get("DASHBOARD_URL", "").strip()
 now = datetime.datetime.now(TR).strftime("%d.%m %H:%M")
-text = "\n".join([f"Steam stats {now}", *lines,
-                  "Toplam:", f"{tot['subscribers']} abone,", f"{tot['views']} görüntülenme",
-                  f"Yeni Görüntülenme: {new_tot['views']}",
+text = "\n".join([f"Steam stats {now}",
                   f"Yeni abone: {new_tot['subscribers']}",
+                  f"Yeni görüntülenme: {new_tot['views']}",
                   f"Yeni yorum: {new_comments}",
+                  *(["", *lines] if lines else []),
+                  "",
+                  f"Toplam: {tot['subscribers']} abone, {tot['views']} görüntülenme",
                   *([f"Dashboard: {dashboard}"] if dashboard else [])])
 
 url = ("https://api.callmebot.com/whatsapp.php?"
