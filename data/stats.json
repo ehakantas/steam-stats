@@ -1,60 +1,66 @@
 {
- "generated_at": 1796936275,
- "previous_generated_at": 1796663393,
+ "generated_at": 1797192000,
+ "previous_generated_at": 1796936275,
  "items": [
   {
    "id": "3823470755",
    "title": "Floating Damage Numbers [Remastered]",
-   "subscribers": 715,
-   "favorites": 52,
-   "views": 2170,
+   "subscribers": 725,
+   "favorites": 53,
+   "views": 2189,
    "comments": 3,
    "time_updated": 1792504781,
    "creator": "76561198087263686",
    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823470755",
    "delta": {
-    "subscribers": 3,
-    "favorites": 0,
-    "views": 23,
+    "subscribers": 10,
+    "favorites": 1,
+    "views": 19,
     "comments": 0
    }
   },
   {
    "id": "3823299960",
    "title": "2x Trophy Bonuses",
-   "subscribers": 2030,
-   "favorites": 141,
-   "views": 5681,
+   "subscribers": 2072,
+   "favorites": 143,
+   "views": 5802,
    "comments": 3,
    "time_updated": 1792472757,
    "creator": "76561198087263686",
    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823299960",
    "delta": {
-    "subscribers": 43,
-    "favorites": 1,
-    "views": 108,
+    "subscribers": 42,
+    "favorites": 2,
+    "views": 121,
     "comments": 0
    }
   },
   {
    "id": "3822703127",
    "title": "Quick Mask Toggle (Remastered)",
-   "subscribers": 63,
-   "favorites": 12,
-   "views": 1315,
+   "subscribers": 65,
+   "favorites": 13,
+   "views": 1330,
    "comments": 1,
    "time_updated": 1792381153,
    "creator": "76561198087263686",
    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3822703127",
    "delta": {
-    "subscribers": -2,
+    "subscribers": 2,
     "favorites": 1,
-    "views": 9,
+    "views": 15,
     "comments": 0
    }
   }
  ],
  "news": [
+  {
+   "title": "The Witcher 4 — World on the Brink | The Game Awards 2026 Cinematic Trailer",
+   "date": 1796952277,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116843",
+   "text": "A wicked change looms over the world…The Conjunction of the Spheres is returning. Dark anomalies ripple across the Continent, bringing strange creatures in their wake. As these terrors emerge, Ciri chooses to embark upon her own Path as a professional monster slayer.For the world needs no chosen one..."
+  },
   {
    "title": "Patch 5.02 for The Witcher 3: Wild Hunt — Remastered is live!",
    "date": 1795698354,
@@ -108,12 +114,6 @@
    "date": 1779971382,
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530888000",
    "text": "Toussaint, the land of love and wine 🍷Join us on May 28th at 5 PM CEST for a special anniversary stream of The Witcher 3: Blood and Wine. Our hosts, Amelia Korzycka and Laura Beitzel, together with their guests Kacper Niepokólczycki and Magdalena Zych, will return once more to the land of knights, v..."
-  },
-  {
-   "title": "Announcing The Witcher 3: Wild Hunt - Songs of the Past",
-   "date": 1779872410,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530884823",
-   "text": "Medallion's humming... that can only mean one thing! It's time to announce we're working on a brand new expansion for The Witcher 3: Wild Hunt! Get ready to return to the Path with Geralt of Rivia in The Witcher 3: Wild Hunt - Songs of the Past, coming in 2027. We’re currently co-developing the expa..."
   }
  ]
 }
